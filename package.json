@@ -1,0 +1,60 @@
+{
+  "name": "@oriz/relay-protocol",
+  "version": "1.0.0",
+  "description": "Privacy-preserving transaction relay system for Solana",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "test": "vitest",
+    "test:coverage": "vitest --coverage",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "solana",
+    "privacy",
+    "relay",
+    "obfuscation",
+    "transaction",
+    "blockchain",
+    "crypto",
+    "mixer"
+  ],
+  "author": "Oriz Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oriz-protocol/relay.git"
+  },
+  "bugs": {
+    "url": "https://github.com/oriz-protocol/relay/issues"
+  },
+  "homepage": "https://oriz.io",
+  "dependencies": {
+    "@solana/web3.js": "^1.87.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0",
+    "eslint": "^8.55.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0"
+  },
+  "peerDependencies": {
+    "@solana/web3.js": "^1.87.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
