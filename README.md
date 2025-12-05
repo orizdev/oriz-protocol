@@ -539,10 +539,7 @@ This protocol is provided for educational and legitimate privacy purposes only. 
 
 ## 🔗 Links
 
-- [Oriz Platform](https://oriz.io)
-- [Documentation](https://docs.oriz.io)
-- [GitHub](https://github.com/oriz-protocol/relay)
-
+- [Oriz Platform](https://oriz.fun)
 ---
 
 <p align="center">
